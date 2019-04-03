@@ -7,7 +7,7 @@ AnyMock是一个通用接口Mock平台，提供Mock配置和模拟响应的服�
 
 <img src="https://github.com/duxiaoman/AnyMock/blob/master/img/mock.png" width="400" hegiht="400"/>
 
-# AnyMock的历史
+## AnyMock的历史
 2014 年，AnyMock 诞生，主要用于银行通道接入测试，解决所依赖服务不稳定或不可用问题，保障项目稳定开展和线下环境的稳定业务回路。
 
 2015-2018 年，AnyMock 在百度金融事业部和度小满金融内部迅速发展，成为基础技术模块，提供了功能测试、异常测试、自动化测试和性能测试解决方案。AnyMock在这个过程中也积累了大量工具类以及使用场景实践。
