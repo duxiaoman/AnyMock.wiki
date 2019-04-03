@@ -10,7 +10,7 @@ AnyMock平台有空间和项目的概念，接口在创建时要设置所属项�
 # 3.接口配置使用说明
 ### 3.1模型设计及名词解释
 
-<img src='http://anymockweb.duxiaoman.com/fe/static/img/image2019-3-11_0-3-21.6b00215.png' width="300" hegiht="300" align=center/>
+<img src='https://github.com/duxiaoman/AnyMock/blob/master/img/1.png' width="300" hegiht="300" align=center/>
 
 
 **接口**：在AnyMock平台，接口是Mock的具体实现，包含Mock的各个属性的定义
@@ -20,12 +20,12 @@ AnyMock平台有空间和项目的概念，接口在创建时要设置所属项�
 **响应**：AnyMock平台最终返回的mock内容。选择不同的配置模式，响应设置也会随之不同。
 
 ##### 3.2Mock处理流程
-<img src="https://anymockweb.duxiaoman.com/fe/static/img/image2019-3-11_0-7-47.88f0a44.png" width="600" hegiht="600" align=center/>
+<img src="https://github.com/duxiaoman/AnyMock/blob/master/img/2.png" width="600" hegiht="600" align=center/>
 
 
 ##### 3.3接口配置说明
 接口配置页面有3部分，第一部分是基础设置，是接口相关属性的设置。第二部分是同步响应设置，是接口同步响应内容的设置。第三部分是异步请求设置，默认不显示，只有“异步请求”开关开启才会显示。
-<img src='https://anymockweb.duxiaoman.com/fe/static/img/image2019-3-29_12-8-56.3e5e8d1.png' width='800'/>
+<img src='https://github.com/duxiaoman/AnyMock/blob/master/img/3.png' width='800'/>
 
 **基础设置**：
 
