@@ -11,7 +11,7 @@ AnyMock平台有空间和项目的概念，接口在创建时要设置所属项�
 ### 3.1模型设计及名词解释
 
 
-<img src="https://anymockweb.duxiaoman.com/fe/static/img/image2019-3-11_0-3-21.6b00215.png)" width="300" hegiht="300" align=center/>
+<img src='https://anymockweb.duxiaoman.com/fe/static/img/image2019-3-11_0-3-21.6b00215.png' width="300" hegiht="300" align=center/>
 
 
 **接口**：在AnyMock平台，接口是Mock的具体实现，包含Mock的各个属性的定义
