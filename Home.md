@@ -1,3 +1,5 @@
+[](https://github.com/duxiaoman/AnyMock/blob/master/img/logo.png)
+# AnyMock是什么
 AnyMock是一个通用接口Mock平台，提供Mock配置和模拟响应的服务。
 
 起源于银行通道接入在所依赖服务不稳定或不可用时模拟系统返回交互报文，保障项目稳定开展和线下环境的稳定业务回路。开源v1.0覆盖了http协议、xml/k-v/json报文格式、同/异步等不同类型的通讯方式，具有可扩展性，可通过脚本语言动态组装响应报文。
