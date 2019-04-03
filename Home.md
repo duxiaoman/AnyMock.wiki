@@ -1,4 +1,5 @@
-[](https://github.com/duxiaoman/AnyMock/blob/master/img/logo.png)
+![](https://github.com/duxiaoman/AnyMock/blob/master/img/logo.png)
+
 # AnyMock是什么
 AnyMock是一个通用接口Mock平台，提供Mock配置和模拟响应的服务。
 
